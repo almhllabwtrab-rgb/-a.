@@ -8,7 +8,7 @@ const { Telegraf } = require('telegraf');
 // وإذا كان المستودع خاصًا فقط يمكنك وضع التوكن هنا.
 const FALLBACK_TOKEN = '';
 
-const BOT_TOKEN = process.env.BOT_TOKEN || FALLBACK_TOKEN;
+const BOT_TOKEN = process.env.BOT_TOKEN || 9214235574:AAHW4HI1S4uJ9DJENDBkQXwX0YCAzWtuvq0;
 const ADMIN_ID = Number(process.env.ADMIN_ID || 5748925491);
 const COOLDOWN_MS = 20 * 60 * 1000; // 20 دقيقة
 const RUN_MS = Number(process.env.RUN_MINUTES || 350) * 60 * 1000;
