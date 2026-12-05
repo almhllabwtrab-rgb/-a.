@@ -1,0 +1,15 @@
+{
+  "name": "telegram-business-autoreply",
+  "version": "1.0.0",
+  "description": "Telegram Business auto-reply bot (telegraf)",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3"
+  }
+}

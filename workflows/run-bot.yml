@@ -1,0 +1,35 @@
+name: Run Telegram Bot
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  schedule:
+    # يعيد التشغيل كل 6 ساعات (حد GitHub الأقصى للمهمة الواحدة 6 ساعات)
+    - cron: '0 */6 * * *'
+
+# نسخة واحدة فقط تعمل في نفس الوقت (تجنب خطأ 409 من تيلجرام)
+concurrency:
+  group: telegram-bot
+  cancel-in-progress: true
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Start bot
+        run: node bot.js
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          ADMIN_ID: '5748925491'
+          RUN_MINUTES: '350'
