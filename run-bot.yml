@@ -30,6 +30,6 @@ jobs:
       - name: Start bot
         run: node bot.js
         env:
-          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          BOT_TOKEN: ${{ 9214235574:AAHW4HI1S4uJ9DJENDBkQXwX0YCAzWtuvq0 }}
           ADMIN_ID: '5748925491'
           RUN_MINUTES: '350'
